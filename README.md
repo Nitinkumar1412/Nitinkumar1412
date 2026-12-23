@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm corrently working on research project - LULC<br>Learning Machine Learning, Deep Learning & LLMs<br>Interested in Explainable AI, NLP and Computer Vision
+I'm corrently working on system design and Devops skills<br>Learning Machine Learning, Deep Learning & LLMs<br>Interested in Explainable AI, NLP and Computer Vision
 
 
 ## 🌐 Socials:
